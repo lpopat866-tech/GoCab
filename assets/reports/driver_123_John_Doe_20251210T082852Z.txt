@@ -1,0 +1,11 @@
+Driver Registration Report
+Generated: 2025-12-10T08:28:52.059667 UTC
+Driver ID: 123
+Full Name: John Doe
+Username: johnd
+Email: john@example.com
+Phone: 0123456789
+
+Notes:
+- This report was automatically generated after driver registration.
+- Verify driver identity and documents before assigning rides.

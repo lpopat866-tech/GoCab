@@ -1,0 +1,15 @@
+Driver Registration Report
+Generated: 2025-12-10T08:38:21.671827 UTC
+User ID: 555
+Full Name: Test Driver
+Username: testd
+Role: driver
+Email: t@example.com
+Phone: 0123456789
+Car Model: Toyota Prius
+Car Number: XYZ-123
+
+
+Notes:
+- This report was automatically generated after registration.
+- Verify identity/documents as needed.

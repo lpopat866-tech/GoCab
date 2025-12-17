@@ -1,0 +1,12 @@
+Passenger Registration Report
+Generated: 2025-12-10T08:33:14.808320 UTC
+User ID: 201
+Full Name: Alice Smith
+Username: alice
+Role: passenger
+Email: alice@example.com
+Phone: 0123456789
+
+Notes:
+- This report was automatically generated after registration.
+- Verify identity/documents as needed.

@@ -1,0 +1,12 @@
+Passenger Registration Report
+Generated: 2025-12-17T07:07:05.195338 UTC
+User ID: 10
+Full Name: Saman
+Username: Saman
+Role: passenger
+Email: samanadhikari36@gmail.com
+Phone: 9866227444
+
+Notes:
+- This report was automatically generated after registration.
+- Verify identity/documents as needed.
